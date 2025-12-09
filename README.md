@@ -12,10 +12,10 @@ This repository demonstrates the **Variant Map Pattern** - a professional approa
 
 ```bash
 # Clone the repository
-git clone https://github.com/Mayoyo25/nextjs-tailwind-variant-patterns.git nextjs-tailwind-variant-starter
+git clone https://github.com/Mayoyo25/nextjs-tailwind-variant-starter.git nextjs-tailwind-variant-starter
 
 # Navigate to the project
-cd nextjs-tailwind-variant-patterns
+cd nextjs-tailwind-variant-starter
 
 # Install dependencies
 npm install
